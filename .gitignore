@@ -24,7 +24,6 @@ yarn-error.log*
 *.xml
 *.sol
 !tester/sol2xml/example.sol
-Dokumentace.pdf
 
 # OS
 .DS_Store
